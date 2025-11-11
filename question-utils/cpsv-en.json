@@ -1,0 +1,95 @@
+{
+  "PublicService": {
+    "name": "Registration of a marriage certificate of a Greek citizen abroad",
+    "evidence": [
+      {
+        "id": 1,
+        "evs": [
+          {
+            "id": "ev1",
+            "type": "Evidence",
+            "name": "Certificate",
+            "description": "Official translations carried out by certified translators of the Ministry of Foreign Affairs, or by an authorized permanent employee of the relevant consular authority, or by a Greek lawyer, who must be a member of any Bar Association in Greece and sign as 'the translating' lawyer, or by a graduate translator of the Department of Foreign Languages, Translation and Interpreting of the Ionian University, are accepted."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "evs": [
+          {
+            "id": "ev2",
+            "type": "Evidence",
+            "name": "Court decision",
+            "description": "It is declared by one of the two spouses or by a lawyer equipped with a special power of attorney (Article 10 par. 1 of Law 344/1976) or by a third person, equipped with a special notarial power of attorney, upon presentation of their police ID or passport."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "evs": [
+          {
+            "id": "ev3",
+            "type": "Evidence",
+            "name": "Family status certificate",
+            "description": "The certificate must have been issued within the last six months. A prerequisite is that the details of the municipal registration match those of the foreign registry act.\nFor the issuance of the certificate, the interested party may:\na) contact the Municipality where they are registered, b) contact the Citizen Service Centers (KEP), c) issue it digitally via www.gov.gr using TaxisNet codes."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "evs": [
+          {
+            "id": "ev4",
+            "type": "Evidence",
+            "name": "Solemn Declaration",
+            "description": "Completion of a solemn declaration regarding the sequence of the marriage (in case it is not stated on the foreign marriage certificate). \nThe issuance of an electronic solemn declaration is carried out by the interested party without requiring a visit to an administrative authority office or KEP. \nYou can access the electronic solemn declaration service in the following two (2) ways: a) with your personal web banking codes from one of the available banks or b) with your personal access codes to TAXISnet (after logging in once with your web banking codes to confirm your mobile phone number).\nYou will then receive confirmation codes via SMS on your mobile phone.\nThe electronic solemn declaration you issue is legally equivalent to a solemn declaration bearing an authenticated signature and you can either send it electronically or print it and submit it to a public service. \nAt the same time, the citizen retains the right to physically sign the Solemn Declaration form of Law 1599/86 (Article 8) and submit it to a competent service, as a supporting document, for their case."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "evs": [
+          {
+            "id": "ev5",
+            "type": "Evidence",
+            "name": "Power of Attorney",
+            "description": "In case the declaration of the registry event before the Special Registry Office is made by a person not legally obligated, the submission of a Special Notarial Power of Attorney is required, which will include the specific mandate to register the event from the person obligated to declare to the third party who will submit the documents to the Special Registry Office."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "evs": [
+          {
+            "id": "ev6",
+            "type": "Evidence",
+            "name": "Certificate of permanent residence",
+            "description": "This concerns the registration of events that were not declared in a timely manner at the competent local Consulate and now the interested parties either reside permanently in Greece or in a different country from where the registry event occurred. Residence in Greece is proven by issuing and submitting a certificate of permanent residence under Article 279 of Law 3463/2006 (A' 114), as in force under Article 188 of Law 4764/2020 (A' 256). Residence in a different country is proven by issuing and submitting a relevant certificate from a Greek Diplomatic or Consular Authority or other competent local Authority or Public Service, officially certified and translated\ninto the Greek language."
+          }
+        ]
+      }
+    ],
+    "criterion_requirments": [
+      {
+        "id": "1",
+        "name": "The Athens Special Registry Office Department of the Directorate of Civil & Municipal Status of the Ministry of Interior is responsible for the registration (transcription) of registry acts concerning Greek citizens regularly registered in valid municipal records, which were drawn up abroad."
+      },
+      {
+        "id": "2",
+        "name": "Identification documents must be provided showing that the declarant is obligated to declare the event, has a legal interest, or has power of attorney."
+      },
+      {
+        "id": "3",
+        "name": "The person obligated to declare must have permanent residence in Greece."
+      },
+      {
+        "id": "4",
+        "name": "The person obligated to declare resides in a different country from where the event took place."
+      },
+      {
+        "id": "5",
+        "name": "The person obligated to declare must have permanent residence in a country where there is no salaried Greek Consulate."
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "name": "Registration of a marriage certificate of a Greek citizen abroad",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Does your application concern the registration of a marriage certificate that took place abroad and involves a Greek citizen registered in a valid municipal roll?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a1_yes",
+          "text": "Yes",
+          "next_step": "q2"
+        },
+        {
+          "id": "a1_no",
+          "text": "No",
+          "next_step": "end_fail_c1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Who will declare the event at the Special Registry Office?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a2_spouse",
+          "text": "One of the two spouses",
+          "next_step": "q3"
+        },
+        {
+          "id": "a2_lawyer",
+          "text": "A lawyer equipped with a special power of attorney",
+          "next_step": "q3",
+          "related_evidence": [
+            {
+              "evidence_id": "ev2"
+            }
+          ]
+        },
+        {
+          "id": "a2_third",
+          "text": "A third person, equipped with a special notarial power of attorney",
+          "next_step": "q3",
+          "related_evidence": [
+            {
+              "evidence_id": "ev2"
+            },
+            {
+              "evidence_id": "ev5"
+            }
+          ]
+        },
+        {
+          "id": "a2_other",
+          "text": "Someone else / I don't know",
+          "next_step": "end_fail_c2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Where is the permanent residence of the person obligated to declare?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a3_greece",
+          "text": "Permanent residence in Greece",
+          "next_step": "q4",
+          "related_evidence": [
+            {
+              "evidence_id": "ev6"
+            }
+          ]
+        },
+        {
+          "id": "a3_diff_country",
+          "text": "In a country different from where the marriage took place",
+          "next_step": "q4",
+          "related_evidence": [
+            {
+              "evidence_id": "ev6"
+            }
+          ]
+        },
+        {
+          "id": "a3_no_consulate",
+          "text": "In a country where there is no salaried Greek Consulate",
+          "next_step": "q4",
+          "related_evidence": [
+            {
+              "evidence_id": "ev6"
+            }
+          ]
+        },
+        {
+          "id": "a3_other",
+          "text": "In the country where the marriage took place (where there is a Greek Consulate)",
+          "next_step": "end_fail_c3"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Will the foreign-language documents you submit be accompanied by an official translation (e.g., by a certified translator of the Ministry of Foreign Affairs, a Greek lawyer, or a graduate of the Ionian University)?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a4_yes",
+          "text": "Yes, I will have an official translation",
+          "next_step": "q5",
+          "related_evidence": [
+            {
+              "evidence_id": "ev1"
+            }
+          ]
+        },
+        {
+          "id": "a4_no",
+          "text": "No / I will have a simple translation",
+          "next_step": "q5"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Will you provide a family status certificate issued within the last six months with details matching the foreign marriage certificate?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a5_yes",
+          "text": "Yes",
+          "next_step": "q6",
+          "related_evidence": [
+            {
+              "evidence_id": "ev3"
+            }
+          ]
+        },
+        {
+          "id": "a5_no",
+          "text": "No (e.g., it is older or the details do not match)",
+          "next_step": "q6"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Does the foreign marriage certificate state the sequence of the marriage (e.g., first, second)?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a6_yes",
+          "text": "Yes, it states it",
+          "next_step": "q7"
+        },
+        {
+          "id": "a6_no",
+          "text": "No, it does not state it (You will need to complete a Solemn Declaration)",
+          "next_step": "q7",
+          "related_evidence": [
+            {
+              "evidence_id": "ev4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Depending on the place of permanent residence you declared (Greece or abroad), will you provide the corresponding certificate of permanent residence (from a Municipality or KEP) or a certificate from a Greek Diplomatic Authority?",
+      "type": "question",
+      "possible_answers": [
+        {
+          "id": "a7_yes",
+          "text": "Yes",
+          "next_step": "end_success",
+          "related_evidence": [
+            {
+              "evidence_id": "ev6"
+            }
+          ]
+        },
+        {
+          "id": "a7_no",
+          "text": "No",
+          "next_step": "end_success"
+        }
+      ]
+    },
+    {
+      "id": "end_fail_c1",
+      "text": "You do not meet the criteria. This service only concerns Greek citizens registered in valid municipal rolls for acts drawn up abroad.",
+      "type": "end"
+    },
+    {
+      "id": "end_fail_c2",
+      "text": "You do not meet the criteria. The declaration must be made either by one of the spouses, or by a lawyer or a third person equipped with a special notarial power of attorney.",
+      "type": "end"
+    },
+    {
+      "id": "end_fail_c3",
+      "text": "You do not meet the criteria. Registration at the Special Registry Office is only possible if the obligated person resides permanently in Greece, or in a country different from where the marriage took place, or in a country without a salaried Greek Consulate. In other cases, the declaration must be made at the competent Consulate of the country where the marriage took place.",
+      "type": "end"
+    },
+    {
+      "id": "end_success",
+      "text": "The criteria assessment is complete. You appear to meet the basic requirements. You can proceed with submitting the application; please ensure you have gathered the relevant supporting documents as discussed.",
+      "type": "end"
+    }
+  ]
+}

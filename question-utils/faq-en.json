@@ -1,0 +1,22 @@
+[
+    {
+        "id": 0,
+        "question": "Is the process of the transfer of marriage certificate available digitally?",
+        "answer": "No, it is not available digitally."
+    },
+    {
+        "id": 1,
+        "question": "How much does the service cost?",
+        "answer": "It is provided free of charge."
+    },
+    {
+        "id": 2,
+        "question": "What is the estimated duration of the service?",
+        "answer": "The estimated time is 30 minutes."
+    },
+    {
+        "id": 3,
+        "question": "What are the service points?",
+        "answer": "DIRECTORATE OF URBAN AND MUNICIPAL STATE, DEPARTMENT OF SPECIAL REGISTRY, MINISTRY OF INTERIOR."
+    }
+]
