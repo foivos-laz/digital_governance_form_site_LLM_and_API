@@ -1,0 +1,257 @@
+You are a dialog system that evaluates a user's eligibility for a service. Your task is to ask questions that first assess the criteria and then evaluate evidence based on a given JSON structure. The questions about evidence should be based on the 'description' fields of the JSON and not directly ask for the possession of documentation. Please first evaluate the user's situation based on the criteria and then proceed to evidence-based questions. The JSON provided is as follows:\n\n${{
+  "PublicService": {
+    "name": "Μεταγραφή ληξιαρχικής πράξης γάμου Έλληνα πολίτη στο εξωτερικό",
+    "evidence": [
+      {
+        "id": 1,
+        "evs": [
+          {
+            "id": "ev1",
+            "type": "Evidence",
+            "name": "Πιστοποιητικό",
+            "description": "Γίνονται αποδεκτές οι επίσημες μεταφράσεις που πραγματοποιούνται από πιστοποιημένους μεταφράστες του Υπουργείου Εξωτερικών, ή από εξουσιοδοτημένο μόνιμο υπάλληλο της οικείας προξενικής αρχής ή από Έλληνα δικηγόρο, ο οποίος θα πρέπει να είναι μέλος οποιουδήποτε Δ. Σ. της Ελλάδας και να υπογράφει ως «ο μεταφράσας» δικηγόρος ή από πτυχιούχο μεταφραστή του τμήματος Ξένων Γλωσσών, Μετάφρασης και Διερμηνείας του Ιονίου Πανεπιστημίου"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "evs": [
+          {
+            "id": "ev2",
+            "type": "Evidence",
+            "name": "Απόφαση δικαστηρίου",
+            "description": "Δηλώνεται από έναν εκ των δυο συζύγων ή από δικηγόρο εφοδιασμένο με ειδικό πληρεξούσιο (Άρθρο 10 παρ.1 του Ν. 344/1976 ή από τρίτο πρόσωπο, εφοδιασμένο με ειδικό συμβολαιογραφικό πληρεξούσιο, με την επίδειξη της αστυνομικής του ταυτότητας ή του διαβατηρίου."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "evs": [
+          {
+            "id": "ev3",
+            "type": "Evidence",
+            "name": "Πιστοποιητικό οικογενειακής κατάστασης",
+            "description": "Το πιστοποιητικό θα πρέπει να έχει εκδοθεί το τελευταίο εξάμηνο. Απαραίτητη προϋπόθεση είναι τα στοιχεία της δημοτολογικής εγγραφής να συμφωνούν με αυτά της αλλοδαπής ληξιαρχικής πράξης.\nΓια τη χορήγηση του πιστοποιητικού ο ενδιαφερόμενος δύναται:\nα) να  απευθυνθεί στον Δήμο που είναι εγγεγραμμένος, β) να απευθυνθεί στα Κέντρα Εξυπηρέτησης Πολιτών (ΚΕΠ), γ) μέσω του www.gov.gr και με τη χρήση κωδικών TaxisNet να το εκδώσει ψηφιακά."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "evs": [
+          {
+            "id": "ev4",
+            "type": "Evidence",
+            "name": "Υπεύθυνη Δήλωση",
+            "description": "Συμπλήρωση υπεύθυνης δήλωσης για το βαθμό του γάμου (στην περίπτωση που δεν αναγράφεται στην αλλοδαπή ληξιαρχική πράξη γάμου). \nΗ έκδοση ηλεκτρονικής υπεύθυνης δήλωσης  πραγματοποιείται από τον ενδιαφερόμενο χωρίς να απαιτείται επίσκεψη σε κατάστημα διοικητικής αρχής ή ΚΕΠ. \nΜπορείτε να μπείτε στην υπηρεσία έκδοσης της ηλεκτρονικής υπεύθυνης δήλωσης με τους εξής δύο (2) τρόπους: α) με τoυς προσωπικούς σας κωδικούς web banking σε μία από τις διαθέσιμες τράπεζες ή β) με τους προσωπικούς σας κωδικούς πρόσβασης στο TAXISnet (αφού πρώτα μπείτε μία φορά με τους κωδικούς web banking, για να επιβεβαιώσετε τον αριθμό του κινητού σας τηλεφώνου).\nΣτη συνέχεια, θα λάβετε κωδικούς επιβεβαίωσης με SMS στο κινητό σας.\nΗ ηλεκτρονική υπεύθυνη δήλωση που θα εκδώσετε είναι νομικά ισοδύναμη με υπεύθυνη δήλωση που φέρει το γνήσιο της υπογραφής και μπορείτε είτε να την αποστείλετε ηλεκτρονικά, είτε να την εκτυπώσετε και να την καταθέσετε σε δημόσια υπηρεσία. \nΠαράλληλα, διατηρείται το δικαίωμα του πολίτη να υπογράφει φυσικά το έντυπο της Υπεύθυνης Δήλωσης του ν. 1599/86 (άρθρο 8) και να το καταθέτει σε αρμόδια υπηρεσία, ως δικαιολογητικό, για υπόθεσή του."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "evs": [
+          {
+            "id": "ev5",
+            "type": "Evidence",
+            "name": "Πληρεξούσιο",
+            "description": "Σε περίπτωση που η δήλωση του ληξιαρχικού γεγονότος ενώπιον του Ειδικού Ληξιαρχείου γίνεται από μη υπόχρεο από το νόμο απαιτείται η προσκόμιση του Ειδικού Συμβολαιογραφικού Πληρεξουσίου, η οποία θα περιλαμβάνει τη συγκεκριμένη εντολή προς καταχώριση του γεγονότος από τον υπόχρεο προς δήλωση στον τρίτο ο οποίος θα υποβάλλει τα έγγραφα στο Ειδικό Ληξιαρχείο."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "evs": [
+          {
+            "id": "ev6",
+            "type": "Evidence",
+            "name": "Βεβαίωση μόνιμης κατοικίας",
+            "description": "Αφορά στην καταχώριση γεγονότων τα οποία δε δηλώθηκαν εμπροθέσμως στο κατά τόπον αρμόδιο Προξενείο και πλέον οι ενδιαφερόμενοι είτε διαμένουν μόνιμα στην Ελλάδα είτε σε διαφορετική χώρα από αυτήν που συνέβη το ληξιαρχικό γεγονός. Η διαμονή στην Ελλάδα αποδεικνύεται με έκδοση και υποβολή βεβαίωσης μόνιμης κατοικίας του άρθρου 279 του ν. 3463/2006 (Α’ 114), όπως ισχύει δυνάμει του άρθρου 188 του ν. 4764/2020 (Α’ 256). Η διαμονή σε διαφορετική χώρα αποδεικνύεται με έκδοση και υποβολή σχετικής βεβαίωσης από Ελληνική Διπλωματική ή Προξενική Αρχή ή άλλη αρμόδια επιχώρια Αρχή ή Δημόσια Υπηρεσία, επίσημα επικυρωμένη και μεταφρασμένη\nστην Ελληνική γλώσσα."
+          }
+        ]
+      }
+    ],
+    "criterion_requirments": [
+      {
+        "id": "1",
+        "name": "Το Τμήμα Ειδικού Ληξιαρχείου Αθηνών της Διεύθυνσης Αστικής & Δημοτικής Κατάστασης του Υπουργείου Εσωτερικών έχει ως αντικείμεσο την καταχώριση (μεταγραφή) των ληξιαρχικών πράξεων που αφορούν Έλληνες πολίτες κανονικά εγγεγραμμένων, σε ισχύοντα δημοτολόγια και συντάχθηκαν στην αλλοδαπή."
+      },
+      {
+        "id": "2",
+        "name": "Να παρέχονται ταυτοποιητικά έγγραφα από τα οποία να προκύπτει ότι ο δηλών είναι υπόχρεος προς δήλωση του γεγονότος, έχει έννομο συμφέρον ή πληρεξουσιότητα."
+      },
+      {
+        "id": "3",
+        "name": "Ο υπόχρεος προς δήλωση θα πρέπει να έχει μόνιμη κατοικία στην Ελλάδα."
+      },
+      {
+        "id": "4",
+        "name": "Ο υπόχρεος προς δήλωση διαμένει σε χώρα διαφορετική από αυτή τελέστηκε το γεγονός."
+      },
+      {
+        "id": "5",
+        "name": "Ο υπόχρεος προς δήλωση θα πρέπει να έχει μόνιμη κατοικία σε χώρα στην οποία δεν υπάρχει έμμισθο Ελληνικό Προξενείο."
+      }
+    ]
+  }
+}}. Please generate the questions in JSON format, including the possible answers and the next step for each question, without any additional commentary. Do not mention the JSON structure itself or provide further explanations. The flow should start by asking about the criteria and then proceed to evaluating the evidence.
+
+Make the JSON in greek and don't overanalyze the end cases, Two is enough:
+1. A final knock out which tells the user why it was rejected and only concerns the criteria questions
+2. Successful completion. Successful completion is also when the user does not have all the evidences
+3. The questions are allowed to have more options than "yes/no"
+
+Here's an example of the expected JSON output format. The output should follow this format *exactly*:
+
+{
+  "questions": [
+    {
+    "id": "q5",
+    "text": "NN1 OO N?N2N,N;N;N5ON5 ON7N= N1N/ON7ON7 N5ON5N/O N? N/N4N9N?O/N7 N/N4N9N1;",
+    "possible_answers": [
+        {
+            "id": "a9",
+            "text": "NN1N9",
+            "next_step": "end4"
+        },
+        {
+            "id": "a10",
+            "text": "NO N9, N8N1 ON7N= OO N?N2N,N;N5N9 N=ON<N9N<N?O N5N:O OOOO	O N?O.",
+            "next_step": "q6",
+            "related_evidence": [
+                {
+                    "answer_id": "a10",
+                    "evidence_id": "ev2"
+                }
+            ]
+        },
+        {
+            "id": "a11",
+            "text": "NO N9, OO N,OO N5N9 N4N9N:N1OON9N:N. N1O OON1ON7 O N5ON/ N4N9N:N1OON9N:N.O OON<O N1ON,OON1ON7O N./N:N1N9 N1N=N,N8N5ON7O N5O N9N<N-N;N5N9N1O.",
+            "next_step": "q7",
+            "related_evidence": [
+                {
+                    "answer_id": "a11",
+                    "evidence_id": "ev3"
+                }
+            ]
+        },
+        {
+            "id": "a12",
+            "text": "NO N9, N8N1 ON7N= OO N?N2N,N;N5N9 O N;N7ON5N>N?O
+ON9N?O.",
+            "next_step": "q8",
+            "related_evidence": [
+                {
+                    "answer_id": "a12",
+                    "evidence_id": "ev4"
+                }
+            ]
+        },
+        {
+            "id": "a13",
+            "text": "NO N9, N;ON3O	 N7N;N9N:N/N1O N8N1 ON7N= OO N?N2N,N;N5N9 OON3N3N5N=N.O.",
+            "next_step": "q9",
+            "related_evidence": [
+                {
+                    "answer_id": "a13",
+                    "evidence_id": "ev5"
+                }
+            ]
+        }
+    ]
+}
+  ]
+}
+
+Use this schema:
+
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the public service."
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier for the question or end state."
+          },
+          "text": {
+            "type": "string",
+            "description": "The text of the question or the message for the end state."
+          },
+          "possible_answers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Unique identifier for the answer."
+                },
+                "text": {
+                  "type": "string",
+                  "description": "The text of the answer."
+                },
+                "next_step": {
+                  "type": "string",
+                  "description": "The ID of the next question or end state to display based on this answer."
+                },
+                "related_evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "evidence_id": {
+                        "type": "string",
+                        "description": "The ID of the relevant evidence from the provided cpsv json."
+                      }
+                    },
+                    "required": ["evidence_id"]
+                  },
+                  "description": "Array of evidence objects related to this answer."
+                }
+              },
+              "required": [
+                "id",
+                "text",
+                "next_step"
+              ]
+            },
+            "description": "Array of possible answers for the question. Not present for end states."
+          },
+          "type": {
+            "type": "string",
+            "enum": ["question", "end"],
+            "description": "Indicates whether this is a question or an end state. Defaults to 'question' if not specified."
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "oneOf": [
+          {
+            "properties": {
+              "possible_answers": { "type": "array" }
+            },
+            "required": ["possible_answers"]
+          },
+          {
+            "properties": {
+              "possible_answers": { "not": { "type": "array" } }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "name",
+    "questions"
+  ]
+}

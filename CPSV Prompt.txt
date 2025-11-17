@@ -1,0 +1,172 @@
+Provide the following JSON without any unnecessary comments. I only need the JSON in markdown format.
+As evidence we have [Πιστοποιητικό, Απόφαση δικαστηρίου, Πιστοποιητικό οικογενειακής κατάστασης, Υπεύθυνη Δήλωση,Πληρεξούσιο, Βεβαίωση μόνιμης κατοικίας], and each piece of evidence has a corresponding ["Γίνονται αποδεκτές οι επίσημες μεταφράσεις που πραγματοποιούνται από πιστοποιημένους μεταφραστές του Υπουργείου Εξωτερικών, ή από εξουσιοδοτημένο μόνιμο υπάλληλο της οικείας προξενικής αρχής ή από Έλληνα δικηγόρο, ο οποίος θα πρέπει να είναι μέλος οποιουδήποτε Δ. Σ. της Ελλάδας και να υπογράφει ως «ο μεταφράσας» δικηγόρος ή από πτυχιούχο μεταφραστή του τμήματος Ξένων Γλωσσών, Μετάφρασης και Διερμηνείας του Ιονίου Πανεπιστημίου", ["Δηλώνεται από έναν εκ των δυο συζύγων ή από δικηγόρο εφοδιασμένο με ειδικό πληρεξούσιο (Άρθρο 10 παρ.1 του Ν. 344/1976 ή από τρίτο πρόσωπο, εφοδιασμένο με ειδικό συμβολαιογραφικό πληρεξούσιο, με την επίδειξη της αστυνομικής του ταυτότητας ή του διαβατηρίου.", alternative of 1], "Το πιστοποιητικό θα πρέπει να έχει εκδοθεί το τελευταίο εξάμηνο. Απαραίτητη προϋπόθεση είναι τα στοιχεία της δημοτολογικής εγγραφής να συμφωνούν με αυτά της αλλοδαπής ληξιαρχικής πράξης.\nΓια τη χορήγηση του πιστοποιητικού ο ενδιαφερόμενος δύναται:\nα) να  απευθυνθεί στον Δήμο που είναι εγγεγραμμένος, β) να απευθυνθεί στα Κέντρα Εξυπηρέτησης Πολιτών (ΚΕΠ), γ) μέσω του www.gov.gr και με τη χρήση κωδικών TaxisNet να το εκδώσει ψηφιακά.", "Συμπλήρωση υπεύθυνης δήλωσης για το βαθμό του γάμου (στην περίπτωση που δεν αναγράφεται στην αλλοδαπή ληξιαρχική πράξη γάμου). \nΗ έκδοση ηλεκτρονικής υπεύθυνης δήλωσης  πραγματοποιείται από τον ενδιαφερόμενο χωρίς να απαιτείται επίσκεψη σε κατάστημα διοικητικής αρχής ή ΚΕΠ. \nΜπορείτε να μπείτε στην υπηρεσία έκδοσης της ηλεκτρονικής υπεύθυνης δήλωσης με τους εξής δύο (2) τρόπους: α) με τoυς προσωπικούς σας κωδικούς web banking σε μία από τις διαθέσιμες τράπεζες ή β) με τους προσωπικούς σας κωδικούς πρόσβασης στο TAXISnet (αφού πρώτα μπείτε μία φορά με τους κωδικούς web banking, για να επιβεβαιώσετε τον αριθμό του κινητού σας τηλεφώνου).\nΣτη συνέχεια, θα λάβετε κωδικούς επιβεβαίωσης με SMS στο κινητό σας.\nΗ ηλεκτρονική υπεύθυνη δήλωση που θα εκδώσετε είναι νομικά ισοδύναμη με υπεύθυνη δήλωση που φέρει το γνήσιο της υπογραφής και μπορείτε είτε να την αποστείλετε ηλεκτρονικά, είτε να την εκτυπώσετε και να την καταθέσετε σε δημόσια υπηρεσία. \nΠαράλληλα, διατηρείται το δικαίωμα του πολίτη να υπογράφει φυσικά το έντυπο της Υπεύθυνης Δήλωσης του ν. 1599/86 (άρθρο 8) και να το καταθέτει σε αρμόδια υπηρεσία, ως δικαιολογητικό, για υπόθεσή του.",["Σε περίπτωση που η δήλωση του ληξιαρχικού γεγονότος ενώπιον του Ειδικού Ληξιαρχείου γίνεται από μη υπόχρεο από το νόμο απαιτείται η προσκόμιση του Ειδικού Συμβολαιογραφικού Πληρεξουσίου, η οποία θα περιλαμβάνει τη συγκεκριμένη εντολή προς καταχώριση του γεγονότος από τον υπόχρεο προς δήλωση στον τρίτο ο οποίος θα υποβάλλει τα έγγραφα στο Ειδικό Ληξιαρχείο.", evidence_is_under_prerequisite:true], "Αφορά στην καταχώριση γεγονότων τα οποία δε δηλώθηκαν εμπροθέσμως στο κατά τόπον αρμόδιο Προξενείο και πλέον οι ενδιαφερόμενοι είτε διαμένουν μόνιμα στην Ελλάδα είτε σε διαφορετική χώρα από αυτήν που συνέβη το ληξιαρχικό γεγονός. Η διαμονή στην Ελλάδα αποδεικνύεται με έκδοση και υποβολή βεβαίωσης μόνιμης κατοικίας του άρθρου 279 του ν. 3463/2006 (Α’ 114), όπως ισχύει δυνάμει του άρθρου 188 του ν. 4764/2020 (Α’ 256). Η διαμονή σε διαφορετική χώρα αποδεικνύεται με έκδοση και υποβολή σχετικής βεβαίωσης από Ελληνική Διπλωματική ή Προξενική Αρχή ή άλλη αρμόδια επιχώρια Αρχή ή Δημόσια Υπηρεσία, επίσημα επικυρωμένη και μεταφρασμένη\nστην Ελληνική γλώσσα."].
+
+As criteria we have :"process_conditions	
+0	
+conditions_num_id	1
+conditions_alternative	false
+conditions_type	"Υπηκοότητας"
+conditions_name	"Το Τμήμα Ειδικού Ληξιαρχείου Αθηνών της Διεύθυνσης Αστικής & Δημοτικής Κατάστασης του Υπουργείου Εσωτερικών έχει ως αντικείμενο την καταχώριση (μεταγραφή) των ληξιαρχικών πράξεων που αφορούν Έλληνες πολίτες κανονικά εγγεγραμμένων, σε ισχύοντα δημοτολόγια και συντάχθηκαν στην αλλοδαπή."
+1	
+conditions_num_id	2
+conditions_alternative	false
+conditions_type	"Διοικητικές"
+conditions_name	"Να παρέχονται ταυτοποιητικά έγγραφα από τα οποία να προκύπτει ότι ο δηλών είναι υπόχρεος προς δήλωση του γεγονότος, έχει έννομο συμφέρον ή πληρεξουσιότητα."
+2	
+conditions_num_id	3
+conditions_alternative	false
+conditions_type	"Μόνιμης κατοικίας/Διαμονής/Εγκατάστασης"
+conditions_name	"Ο υπόχρεος προς δήλωση θα πρέπει να έχει μόνιμη κατοικία στην Ελλάδα."
+3	
+conditions_num_id	4
+conditions_alternative	true
+conditions_alternative_of_selector	"3"
+conditions_alternative_of	3
+conditions_type	"Μόνιμης κατοικίας/Διαμονής/Εγκατάστασης"
+conditions_name	"Ο υπόχρεος προς δήλωση διαμένει σε χώρα διαφορετική από αυτή τελέστηκε το γεγονός."
+4	
+conditions_num_id	5
+conditions_alternative	true
+conditions_alternative_of_selector	"3"
+conditions_alternative_of	3
+conditions_type	"Μόνιμης κατοικίας/Διαμονής/Εγκατάστασης"
+conditions_name	"Ο υπόχρεος προς δήλωση θα πρέπει να έχει μόνιμη κατοικία σε χώρα στην οποία δεν υπάρχει έμμισθο Ελληνικό Προξενείο."."
+
+Name of the public service.: "Μεταγραφή ληξιαρχικής πράξης γάμου Έλληνα πολίτη στο εξωτερικό"
+
+Here's an example of the expected JSON output format. The output should follow this format *exactly*:
+{
+    "PublicService": {
+        "name": "NN:N4N?ON7 N4N9N1N2N1ON7ON/N?O",
+        "evidence": [
+            {
+                "id": 1,
+                "evs": [
+                    {
+                        "id": "ev1",
+                        "type": "Evidence",
+                        "name": "NN5N;ON/N? N$N1OOOON7ON1O",
+                        "description": "N N-ON1N= ON7O N5O N/N4N5N9N>N7O ON?O O OO	OOOOO N?O N4N5N;ON/N?O ON1OOOON7ON1O N1O N1N9ON5N/ON1N9 N:N1N9 N7 OO N?N2N?N;N. O/ON?O N:N1N9 OO	N= N4O
+N? OON5O	N= ON?O N4N5N;ON/N?O, OON7N= N/N4N9N1 ON5N;N/N4N1."
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "evs": [
+                    {
+                        "id": "ev2",
+                        "type": "Evidence",
+                        "name": "N N9OON?O N?N9N7ON9N:O N3N-N=N=N7ON7O N. N?N9N:N?N3N5N=N5N9N1N:N.O N:N1ON,OON1ON7O",
+                        "description": "N%O N?N2N,N;N;N5ON1N9 N1N=ON/ ON?O NN5N;ON/N?O N$N1OOOON7ON1O N1O N?N:N;N5N9OON9N:N, N:N1N9 N<ON=N? ON5 O N5ON9O OOON5N9O N1N=N7N;N/N:O	N= N:N,OO	 OO	N= N4ON4N5N:N1 (12) N5OON= N. N<ON=N9N<O	N= N:N1ON?N/N:O	N= N5N>O	ON5ON9N:N?O
+ N?N9 N?O N?N/N?N9 N4N5N= N4N9N1N8N-ON?ON= N4N5N;ON/N? ON1OOOON7ON1O."
+                    }
+                ]
+            },
+        ],
+        "criterion_requirments": [
+            {
+                "id": "1",
+                "name": "NN1 N5N/N=N1N9 NN;N;N7N=N1O O N?N;N/ON7O."
+            }
+        ]
+    }
+}
+
+JSON schema:
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Public Service Schema",
+  "description": "Schema for a public service related to disability assessment and certification.",
+  "type": "object",
+  "properties": {
+    "PublicService": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the public service."
+        },
+        "evidence": {
+          "type": "array",
+          "description": "List of required evidence for the public service.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer",
+                "description": "Unique identifier for the evidence group."
+              },
+              "evs": {
+                "type": "array",
+                "description": "List of specific evidence within the group.",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "description": "Unique identifier for the evidence."
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Type of evidence (e.g., 'Evidence').",
+                      "enum": ["Evidence"]
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "Name of the evidence."
+                    },
+                    "description": {
+                      "type": "string",
+                      "description": "The corresponding evidence_note corresponding to the evidence"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "type",
+                    "name",
+                    "description"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "id",
+              "evs"
+            ]
+          }
+        },
+        "criterion_requirments": {
+          "type": "array",
+          "description": "List of criterion requirements for the public service.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Unique identifier for the criterion requirement."
+              },
+              "name": {
+                "type": "string",
+                "description": "Name of the criterion requirement."
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        }
+      },
+      "required": [
+        "name",
+        "evidence",
+        "criterion_requirments"
+      ]
+    }
+  },
+  "required": [
+    "PublicService"
+  ]
+}
